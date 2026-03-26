@@ -1,0 +1,3 @@
+cargo build --release --target wasm32-wasip1
+
+cargo run -- "D:\Taxcpc-Backend-New\htmltemplating-rust\data.csv" "D:\Taxcpc-Backend-New\htmltemplating-rust\data.pdf"
